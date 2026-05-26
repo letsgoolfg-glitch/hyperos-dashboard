@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1E40AF;
+  --accent: #06B6D4;
+  --dark: #0B1120;
+}
+
+body {
+  background: var(--dark);
+  color: #e2e8f0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background: linear-gradient(-45deg, #0B1120, #1E40AF, #06B6D4, #1E3A8A);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4B5563;
+}
+
+/* Recharts tooltip styling */
+.recharts-default-tooltip {
+  background: #1F2937 !important;
+  border: 1px solid #374151 !important;
+  border-radius: 8px !important;
+}
+.recharts-tooltip-label {
+  color: #06B6D4 !important;
+  font-weight: 600 !important;
+}
